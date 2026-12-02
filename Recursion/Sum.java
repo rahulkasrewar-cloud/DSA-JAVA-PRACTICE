@@ -12,9 +12,9 @@ public class Sum {
         return n + sum( n - 1 );
     }
     static int Digitsum(int n){
-        if ( n == 0 ){
-            return 0;
+        if ( n == 0 ){                       // if(n%10 == n)
+            return 0;                        // return n;
         }
-        return (n % 10) + Digitsum(n / 10);
+        return (n % 10) + Digitsum(n / 10);  // product also (n%10) + prod(n/10);
     }
 }
