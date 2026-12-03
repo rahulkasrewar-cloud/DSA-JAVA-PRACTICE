@@ -1,5 +1,5 @@
 
-public class Reverse {
+public class ReverseNumber {
     static int sum = 0;
     static void rev(int n){
         if(n == 0){
