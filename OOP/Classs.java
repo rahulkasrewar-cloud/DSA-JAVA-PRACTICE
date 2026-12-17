@@ -29,8 +29,6 @@ public class Classs {
         System.out.println(uday.roll);
         System.out.println(uday.name);
         System.out.println(uday.marks);
-
-       
     }
 }
 // This is an Class.
