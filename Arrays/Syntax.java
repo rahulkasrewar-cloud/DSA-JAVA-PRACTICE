@@ -23,7 +23,6 @@ public class Syntax {
          String[] arr = new String[5];
          System.out.println(arr);
         
-
     }
    
 }

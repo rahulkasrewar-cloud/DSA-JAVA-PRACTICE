@@ -7,6 +7,7 @@ public class Classs {
         // new is an dianamically memory allocation . use in runtime of code
         // Student() . it is an constructure use for what happens after object will be created .
         //constructure is an function that creates an object.
+        // Whenever you call constructure it creates new object.........
 
         Student rahul = new Student();
 

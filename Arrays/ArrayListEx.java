@@ -1,12 +1,9 @@
-
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class ArrayListEx {
     public static void main(String[] args) {
-        Scanner in = new Scanner(System.in);
+        
          // SYNTEX
-
          ArrayList <Integer> list = new ArrayList<>(5);
 
          list.add(45);
@@ -20,8 +17,5 @@ public class ArrayListEx {
          
          list.remove(2);
          System.out.println(list);
-
-         in.close();
     }
-    
 }

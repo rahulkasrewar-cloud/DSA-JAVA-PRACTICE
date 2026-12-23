@@ -1,6 +1,8 @@
 import java.util.Arrays;
+
 public class MoveZeros {
     public static void move(int[] nums) {
+
         int insertPos = 0;
         for (int num : nums) {
             if (num != 0) {

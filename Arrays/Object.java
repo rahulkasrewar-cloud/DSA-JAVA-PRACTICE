@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 import java.util.Arrays;
 
@@ -14,11 +13,9 @@ public class Object {
             str[i] = in.next();
             
         }
-
         str[2] = "Rahul";   // modifying the string or element
         System.out.println(Arrays.toString(str));
         in.close();
 
     }
-
 }

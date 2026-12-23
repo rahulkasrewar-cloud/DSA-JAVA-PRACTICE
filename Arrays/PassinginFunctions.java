@@ -1,4 +1,3 @@
-
 import java.util.Arrays;
 
 public class PassinginFunctions {
@@ -11,6 +10,6 @@ public class PassinginFunctions {
     }
     static void change(int[] arr) {
         arr[1] = 99;
+
     }
-    
 }

@@ -40,9 +40,7 @@ public class MultiDimention {
         for (int[] a : arr) {
             System.out.println(Arrays.toString(a));
         }
-
     }
-
 in.close();
     }
 }

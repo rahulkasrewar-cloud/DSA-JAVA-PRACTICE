@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 import java.util.Arrays;
 
@@ -15,7 +14,6 @@ public class Inputs {
         arr [4] = 456;
 
         // internaly its working like this { 23, 45, 105, 233, 456}
-
         // input using for loop
 
         for ( int i = 0; i < arr.length; i++) {
@@ -25,5 +23,4 @@ public class Inputs {
         in.close();
 
     }
-    
 }
